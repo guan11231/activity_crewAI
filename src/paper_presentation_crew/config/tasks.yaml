@@ -1,0 +1,33 @@
+research_task:
+  description: >
+    針對 {topic} 進行基礎研究，整理以下內容：
+    1. 主題背景與定義
+    2. 三到五個關鍵觀點
+    3. 可用於課堂報告的案例或應用情境
+    4. 後續撰寫報告時應強調的重點
+  expected_output: >
+    一份條理清楚的中文研究摘要，使用小標與條列呈現，方便後續報告撰寫。
+  agent: researcher
+
+write_task:
+  description: >
+    根據研究摘要，撰寫一份中文報告初稿，內容需包含：
+    1. 前言
+    2. 主題分析
+    3. 案例或應用說明
+    4. 結論
+  expected_output: >
+    一份適合課堂作業使用的中文報告草稿，採用 Markdown 格式。
+  agent: writer
+
+review_task:
+  description: >
+    根據研究摘要與報告初稿，從課堂作業評分角度進行審查。
+    請檢查主題是否聚焦、結構是否完整、論述是否清楚、案例是否適切，
+    並給出明確的修正建議。
+  expected_output: >
+    一份中文審查結果，必須包含：
+    1. 評語
+    2. 總分（0~100）
+    3. 是否需要修改（是或否）
+  agent: reviewer
